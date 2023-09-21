@@ -19,18 +19,24 @@ In most cases, a `casId` is the same as your application package name / app stor
 > Do not initialize mediated advertising SDKs (CAS does that for you).  
 > Not following this step will result in noticeable integration issues.
 
-```java
-import com.cleversolutions.ads.*;
-import com.cleversolutions.ads.android.CAS;
-
-class MainApplication extends Application{
-
-  @Override
-  protected void onCreate() {
-      super.onCreate();
-      // Configure AdsSettings before initialize
-      MediationManager manager = getAdManager();
-  }
+```typescript
+import { AdType, CAS } from 'react-native-cas';
+...
+const { manager, result } = await CAS.buildManager(
+    {
+        consentFlow: {
+          requestGDPR: true,
+          requestATT: true,
+          privacyPolicy: 'url',
+        },
+        testMode: false,
+        userId: 'user_id',
+        adTypes: [AdType.Interstitial, AdType.Banner],
+        casId: '1234567890',
+    },
+    onConsentFlowReleasedCallback,
+);
+```
 
   public MediationManager getAdManager(){
     return CAS.buildManager()
