@@ -69,13 +69,12 @@ const {manager, result} = await CAS.buildManager({
 ## Manual consent flow
 You can use the `showConsentFlow` method on the `CAS` class to present the dialog.
 ```typescript
-CAS.showConsentFlow({
+const result = await CAS.showConsentFlow({
     privacyPolicy: value,
     requestATT: value,
     requestGDPR: value
 });
 ```
-If you need to perform any actions after the user has made a choice the dialog, place that logic in the `OnDismissListener`.  
 
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  
