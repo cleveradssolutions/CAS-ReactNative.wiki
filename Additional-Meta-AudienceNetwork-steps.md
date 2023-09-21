@@ -1,0 +1,35 @@
+## Audience Network data Processing Options
+For information about how to implement Facebook’s Limited Data Use flag in California, visit [Facebook’s developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
+
+If you do not want to enable Limited Data Use (LDU) mode, pass an empty string array:
+```java
+AudienceNetworkSettings.setDataProcessingOptions( new String[] {} );  
+```
+To enable LDU for users and specify user geography, call `setDataProcessingOptions` in a form like this:
+```java
+AudienceNetworkSettings.setDataProcessingOptions( new String[] {"LDU"}, 1, 1000 );
+```
+
+## Network security configuration
+The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
+
+1. Create `res/xml/network_security_config.xml` file, add `domain-config` tag with sets `cleartextTrafficPermitted` attribute to `true`:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>
+```
+2. Add the `network_security_config.xml` file to your **AndroidManifest.xml**:
+```xml
+<manifest>
+    <application 
+		...
+        android:networkSecurityConfig="@xml/network_security_config">
+    </application>
+</manifest>
+```

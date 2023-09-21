@@ -1,0 +1,1 @@
+Clever Ads Solutions Privacy Policy has been moved to https://cleveradssolutions.com/privacy-policy
