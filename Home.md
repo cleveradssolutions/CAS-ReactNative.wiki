@@ -2,7 +2,7 @@
 [Google Families Ads Program]: Google-Plays-Families-Policy
 
 [CAS Base]: https://cleveradssolutions.com
-[casNotes]: https://github.com/cleveradssolutions/CAS-Android/releases
+[casNotes]: https://github.com/cleveradssolutions/CAS-ReactNative/releases
 [Google Ads]: https://admob.google.com/home
 [amNotes]: https://developers.google.com/admob/android/rel-notes
 [Unity Ads]: https://unity.com/solutions/unity-ads
@@ -95,6 +95,16 @@ implementation 'com.cleveradssolutions:cas-families:3.2.5'
 implementation 'com.cleveradssolutions:cas-sdk:3.2.5' 
 ```
 ### iOS
+You could enable necessary modules via passings ENV variables to `pod install` command, for example:
+```bash
+ENABLE_OPTIMAL=1 pod install
+```
+- An **Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications, install by passing `ENABLE_OPTIMAL=1`.
+- A **Families Ads Solutions** designed for applications tagged at a children's audience, install by passing `ENABLE_FAMILIES=1`  
+The solution is fully compatible with apps in the [Google Families Ads Program], read more below.
+- A **Base SDK** of CleverAdsSolutions only without dependencies on third party adapters. Using only the base SDK, you can add any adapters separately. Already included into library.
+
+### Available networks
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
 
