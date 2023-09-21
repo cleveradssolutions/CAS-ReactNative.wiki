@@ -10,7 +10,7 @@ To enable LDU for users and specify user geography, call `setDataProcessingOptio
 AudienceNetworkSettings.setDataProcessingOptions( new String[] {"LDU"}, 1, 1000 );
 ```
 
-## Network security configuration
+## Network security configuration (Android)
 The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
