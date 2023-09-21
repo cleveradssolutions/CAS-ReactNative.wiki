@@ -37,26 +37,6 @@ const { manager, result } = await CAS.buildManager(
     onConsentFlowReleasedCallback,
 );
 ```
-
-  public MediationManager getAdManager(){
-    return CAS.buildManager()
-       // Set your CAS ID
-       .withCasId(BuildConfig.APPLICATION_ID)
-       .withCompletionListener(config -> {
-          String initErrorOrNull = config.getError();
-          String userCountryISO2OrNull = config.getCountryCode();
-          boolean protectionApplied = config.isConsentRequired();
-          MediationManager manager = config.getManager();
-       })
-       // List Ad formats used in app
-       .withAdTypes(AdType.Banner, AdType.Interstitial, AdType.Rewarded)
-       // Use Test ads or live ads
-       .withTestAdMode(isTestBuild)
-       .initialize(this);
-  }
-}
-```
-
 ## Ads processing
 CAS have functionality to limit the processing of specific `AdType`.  
 This can be useful when you need to improve application performance by turning off unused formats.  
