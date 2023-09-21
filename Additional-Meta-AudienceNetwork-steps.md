@@ -1,4 +1,4 @@
-## Audience Network data Processing Options
+## Audience Network Data Processing Options
 For information about how to implement Facebook’s Limited Data Use flag in California, visit [Facebook’s developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
 
 If you do not want to enable Limited Data Use (LDU) mode, pass an empty string array:
@@ -15,6 +15,7 @@ CAS.setAudienceNetworkDataProcessingOptions({
     country: 1000,
 });
 ```
+## iOS Advertising Tracking Enabled for Audience Network
 
 ## Network security configuration (Android)
 The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
