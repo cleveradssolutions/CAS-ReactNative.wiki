@@ -67,19 +67,13 @@ const {manager, result} = await CAS.buildManager({
 ```
 
 ## Manual consent flow
-You can use the `show()` method on the `ConsentFlow` instance to present the dialog.
-```java
-new ConsentFlow()
-    .withDismissListener(new ConsentFlow.OnDismissListener() {
-        @Override
-        public void onConsentFlowDismissed(int status) {
-            if (CAS.settings.userConsent == ConsentStatus.ACCEPTED){
-                // any actions here
-            }
-        }
-    })
-    .withUIContext(activity)
-    .show();
+You can use the `showConsentFlow` method on the `CAS` class to present the dialog.
+```typescript
+CAS.showConsentFlow({
+    privacyPolicy: value,
+    requestATT: value,
+    requestGDPR: value
+});
 ```
 If you need to perform any actions after the user has made a choice the dialog, place that logic in the `OnDismissListener`.  
 
