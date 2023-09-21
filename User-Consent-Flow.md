@@ -124,7 +124,7 @@ You do not need to set this flag for users who are outside California. If you do
 
 ## Additional iOS Steps
 
-### 1. Asking user permission to track them or access their device’s advertising identifier
+### Asking user permission to track them or access their device’s advertising identifier
 With iOS 14.5 and later, you need to receive the user’s permission through the AppTrackingTransparency framework in order to track them or access their device’s advertising identifier. 
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
@@ -132,18 +132,6 @@ With iOS 14.5 and later, you need to receive the user’s permission through the
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Read more about Asking Permission to Track and AppTrackingTransparency Framework on [Apple developer page](https://developer.apple.com/app-store/user-privacy-and-data-use/)
-
-### 2. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
-Any businesses established are required to comply with GDPR in Europe, CCPA in California, LGPD in Brazil, PIPEDA in Canada or risk facing heavy fines.
-
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
-> Keep in mind that it’s best to contact qualified legal professionals, if you haven’t done so already, to get more information and be well-prepared for compliance.  
-> 
-> Read more about:
-> - GDPR - [General Data Protection Regulation](https://gdpr-info.eu)
-> - CCPA - [The California Consumer Privacy Act](https://theccpa.org)
-> - LGPD - [General Personal Data Protection Act](https://lgpd-brazil.info)
-> - PIPEDA - [The _Personal Information Protection and Electronic Documents Act](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/)
 
 ### Add User Tracking usage description
 To display the App Tracking Transparency authorization request for accessing the IDFA, update your `Info.plist` to add the [NSUserTrackingUsageDescription](https://developer.apple.com/documentation/bundleresources/information_property_list/nsusertrackingusagedescription) key with a custom message describing your usage. Below is an example description text:
