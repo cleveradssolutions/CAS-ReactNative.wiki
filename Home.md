@@ -125,7 +125,7 @@ Check the additional features of the script by running the command:
 ruby casconfig.rb --help
 ```
 #### Manually configure project
-Instead of using a script, you can manually complete [additional steps to configure your project](https://github.com/cleveradssolutions/CAS-iOS/wiki/Manually-configure-project).
+Instead of using a script, you can manually complete [additional steps to configure your project (iOS SDK Wiki)](https://github.com/cleveradssolutions/CAS-iOS/wiki/Manually-configure-project).
 
 ### Available networks
 
