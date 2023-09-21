@@ -45,9 +45,9 @@ const cpm = impression.cpm;
 You can also check the precision estimate for the `cpm` value, as shown in the following example:
 ```typescript
 const precision = impression.priceAccuracy;
-if (precision == PriceAccuracy.FLOOR) {
+if (precision == PriceAccuracy.Floor) {
     // The value is minimum eCPM, obtained from the ad network waterfall configuration.
-} else if (precision == PriceAccuracy.BID) {
+} else if (precision == PriceAccuracy.Bid) {
     // The value is exact and committed per 1000 impressions
 } else{
     // The value is not disclosed by the demand source, cpm will return 0. 
@@ -56,16 +56,16 @@ if (precision == PriceAccuracy.FLOOR) {
 
 ### Ad creative
 You can also retrieve information about the current ad (such as its mediated network and creative ID), and you will be able to report creative issues for that ad to our Ad review team.
-```java
-AdType placementType = impression.getAdType();
-@Nullable String creativeId = impression.getCreativeIdentifier();
-String networkName = impression.getNetwork();
-String networkSDKVersion = impression.getVersionInfo();
-String casUnitId = impression.getIdentifier();
+```typescript
+const placementType = impression.adType;
+const creativeId = impression.creativeId;
+const networkName = impression.network;
+const networkSDKVersion = impression.versionInfo;
+const casUnitId = impression.identifier;
 ```
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
-> `impression.getCreativeIdentifier()` may return null.
+> `impression.creativeIdentifier` may return null.
 
 A list of all supported networks can be found in `AdNetwork` class. For example:
 ```java
