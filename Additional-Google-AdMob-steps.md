@@ -28,6 +28,20 @@ You can find your Admob App ID in the CAS UI:
 ```
 The Google Mobile Ads SDK was initialized incorrectly.
 ```
+### iOS
+
+3. Add a `GADApplicationIdentifier` key to your app's `Info.plist` file.  
+5. Insert AdMob app ID to `<string>`, as shown below.
+```xml
+<!-- Sample AdMob App ID: ca-app-pub-3940256099942544~1458002511 -->
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyy</string>
+```
+
+**Note** that failure to add the `GADApplicationIdentifier` key as shown above results in a crash with the message:
+```
+The Google Mobile Ads SDK was initialized incorrectly.
+```
 
 ## Delay app measurement
 
