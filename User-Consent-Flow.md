@@ -36,12 +36,13 @@ const {manager, result} = await CAS.buildManager({
 
 ### Privacy Policy URL
 One requirement of the consent dialog is to provide the user with a link to the Privacy Policy.  
-To add a link to the Privacy policy, create CAS Manager `withConsentFlow()`:
-```kotlin
-builder.withConsentFlow(
-    ConsentFlow()
-        .withPrivacyPolicy("https://url_to_privacy_policy")
-)
+To add a link to the Privacy policy, create CAS Manager with `consentFlow` param:
+```typescript
+const {manager, result} = await CAS.buildManager({
+    consentFlow: {
+        privacyPolicy: url
+    },
+});
 ```
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > If you don't define a link to your application's policy, the user will follow the link to [Clever Ads Solutions policy](https://cleveradssolutions.com/privacy-policy).
