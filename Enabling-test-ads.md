@@ -15,8 +15,10 @@ This guide explains how to enable test ads in your ads integration. It's importa
 The quickest way to enable testing is to use test ad mode. The test ad mode are not associated with your CAS account, so there's no risk of your account generating invalid traffic when using these test ad mode.
 
 The easiest way to load test ads is to use:
-```kotlin
-CAS.buildManager().withTestAdMode(true).Initialize()
+```typescript
+CAS.buildManager({
+    testMode: true,
+});
 ```
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
