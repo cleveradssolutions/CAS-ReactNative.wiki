@@ -32,7 +32,7 @@ By default, the Google Mobile Ads SDK initializes app measurement and begins sen
 
 However, if your app requires user consent before these events can be sent, you can delay app measurement until CAS explicitly initialize the Google Mobile Ads SDK.
 
-To delay app measurement, add the following `<meta-data>` tag in your `AndroidManifest.xml`.
+To delay app measurement on Android, add the following `<meta-data>` tag in your `AndroidManifest.xml`.
 ```xml
 <manifest>
    <application>
@@ -41,6 +41,11 @@ To delay app measurement, add the following `<meta-data>` tag in your `Androi
          android:value="true"/>
    </application>
 </manifest>
+```
+To delay app measurement on iOS, add the GADDelayAppMeasurementInit key with a boolean value of YES to your app’s Info.plist. You can make this change programmatically:
+```xml
+<key>GADDelayAppMeasurementInit</key>
+<true/>
 ```
 
 ## Google Ads Consent for cookies
