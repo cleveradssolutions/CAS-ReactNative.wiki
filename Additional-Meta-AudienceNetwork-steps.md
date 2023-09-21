@@ -8,8 +8,12 @@ CAS.setAudienceNetworkDataProcessingOptions({
 });
 ```
 To enable LDU for users and specify user geography, call `setDataProcessingOptions` in a form like this:
-```java
-AudienceNetworkSettings.setDataProcessingOptions( new String[] {"LDU"}, 1, 1000 );
+```typescript
+CAS.setAudienceNetworkDataProcessingOptions({
+    state: 1,
+    options: ['LDU'],
+    country: 1000,
+})
 ```
 
 ## Network security configuration (Android)
