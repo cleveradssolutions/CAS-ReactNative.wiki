@@ -20,7 +20,8 @@ If you just want to experiment or test the SDK, you can skip link your project.
 CAS uses a mediation configuration caching system to handle unexpected situations. 
 1. Click **Download CAS settings** button.
 2. A `cas_settings[settings_id].json` file will be downloaded.
-3. Move your config file into the **module (app-level)** `/src/res/raw/` directory of your app.  
+3. (Android) Move your config file into the **module (app-level)** `/src/res/raw/` directory of your app.  
+4. (iOS) If you don't used `casconfig.rb` file, you need to include `cas_settings[settings_id].json` to your XCode project (do not forget about `Copy if needed` flag when adding file via XCode)
 
 ### What do you need to know about this config file?
 - The CAS config file contains unique, but non-secret identifiers for your project. 
