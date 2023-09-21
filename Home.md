@@ -35,36 +35,52 @@
 [DigitalTurbine]: https://www.digitalturbine.com
 [dtNotes]: https://developer.digitalturbine.com/hc/en-us/articles/360010834177-Marketplace-Android-Changelog
 
-
-:zap: Prerequisites:
+:zap: Android prerequisites:
 - `minSdkVersion` 21 or higher
 - `compileSdkVersion` 33
 - Gradle 7.1 or higher
 
-1. [Add Maven repositories](#add-maven-repositories)
+1. [Install NPM dependency](#install-npm-dependency)
+2. [Add Maven repositories](#add-maven-repositories-android)
+3. [Add Ads Solution](#add-ads-solution)
+
+:zap: iOS prerequisites:
+- XCode 14.3 or higher
+- iOS 12 or higher
+
+1. [Install NPM dependency](#install-npm-dependency)
 2. [Add Ads Solution](#add-ads-solution)
 ***
-## Add Maven repositories
-Add the following `repositories` block to the `settings.gradle` file so that Gradle can download the artifacts of ad networks:
+## Install NPM dependency
+Use your package manager to install dependency from NPM:
+```bash
+npm install react-native-cas
+```
+***
+## Add Maven repositories (Android)
+Add the following lines of `repositories` block to the `android/build.gradle` file so that Gradle can download the artifacts of ad networks:
 ```gradle
-dependencyResolutionManagement {
+allprojects {
   repositories {
-     google()
-     mavenCentral()
-     maven { url = "https://android-sdk.is.com/" } // IronSource
-     maven { url = "https://aa-sdk.s3-eu-west-1.amazonaws.com/android_repo" } // SuperAwesome
-     maven { url = "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea" } // Mintegral
-     maven { url = "https://artifact.bytedance.com/repository/pangle" } // Pangle
-     maven { url = "https://sdk.tapjoy.com/" } // TapJoy
-     maven { url = "https://cboost.jfrog.io/artifactory/chartboost-ads/" } // Chartboost
+    // Add this lines
+    google()
+    mavenCentral()
+    maven { url = "https://android-sdk.is.com/" } // IronSource
+    maven { url = "https://aa-sdk.s3-eu-west-1.amazonaws.com/android_repo" } // SuperAwesome
+    maven { url = "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea" } // Mintegral
+    maven { url = "https://artifact.bytedance.com/repository/pangle" } // Pangle
+    maven { url = "https://sdk.tapjoy.com/" } // TapJoy
+    maven { url = "https://cboost.jfrog.io/artifactory/chartboost-ads/" } // Chartboost
   }
 }
 ```
 
 ## Add Ads Solution
 Clever Ads Solutions provide ready-made solutions for you to choose from.  
-Such solutions do not require you to add each network adapter separately in dependencies.  
-Add one of the following `dependencies` of the standard Clever Ads Solution to your app-level `build.gradle` file.
+Such solutions do not require you to add each network adapter separately in dependencies. 
+
+### Android 
+Add one of the following `dependencies` of the standard Clever Ads Solution to your `android/app/build.gradle` file.
 - An **Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
 ```gradle
 implementation 'com.cleveradssolutions:cas:3.2.5'
@@ -78,6 +94,7 @@ implementation 'com.cleveradssolutions:cas-families:3.2.5'
 ```gradle
 implementation 'com.cleveradssolutions:cas-sdk:3.2.5' 
 ```
+### iOS
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
 
