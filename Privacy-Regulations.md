@@ -10,10 +10,12 @@ Publishers may designate all inventory within their applications as being child-
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Read more about [Children’s Online Privacy Protection Act (COPPA)](https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children%27s-privacy)
 
-### Audience.CHILDREN
-If you know that the user falls within an age-restricted category (i.e., under the age of 16), you must set the `CHILDREN` audience flag:
-```kotlin
-CAS.settings.taggedAudience = Audience.CHILDREN
+### Audience.Children
+If you know that the user falls within an age-restricted category (i.e., under the age of 16), you must set the `Children` audience flag:
+```typescript
+CAS.setSettings({
+    taggedAudience: Audience.Children,
+});
 ```
 It also allows application to comply with the Google Play Families Policy requirements:
  - Ads displayed to those users do not involve interest-based advertising or remarketing;
@@ -21,16 +23,20 @@ It also allows application to comply with the Google Play Families Policy requir
  - Ads displayed to those users follow the Families ad format requirements;
  - Compliance with all applicable legal regulations and industry standards relating to advertising to children.
 
-### Audience.NOT_CHILDREN
-If you know that the user does not fall within an age-restricted category, you must set the `NOT_CHILDREN` audience flag:
-```kotlin
-CAS.settings.taggedAudience = Audience.NOT_CHILDREN
+### Audience.NotChildren
+If you know that the user does not fall within an age-restricted category, you must set the `NotChildren` audience flag:
+```typescript
+CAS.setSettings({
+    taggedAudience: Audience.NotChildren,
+});
 ```
 
-### Audience.UNDEFINED
+### Audience.Undefined
 The user's age has not been determined.
-```kotlin
-CAS.settings.taggedAudience = Audience.UNDEFINED
+```typescript
+CAS.setSettings({
+    taggedAudience: Audience.Undefined,
+});
 ```
 If your app's target age groups include both children and older audiences, any ads that may be shown to children must comply with Google Play's Families Ads Program.  
 A neutral age screen must be implemented so that any ads not suitable for children are only shown to older audiences.  
