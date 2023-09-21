@@ -43,23 +43,27 @@ This can be useful when you need to improve application performance by turning o
 Or if you have determined that the user will no longer need to be shown ads, for example after purchase. 
 
 List the `AdTypes` that will be used in your application:
-```java
-managerBuilder.withAdTypes(AdType.Banner, AdType.Interstitial, AdType.Rewarded);
+```typescript
+const { manager, result } = await CAS.buildManager(
+    {
+        adTypes: [AdType.Interstitial, AdType.Banner],
+    },
+);
 ```
 🌟 Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
 
-Also, the state can be changed after initialization using the following methods:
-```java
+Also, the state can be changed after initialisation using the following methods:
+```typescript
 manager.setEnabled(AdType.Interstitial, false);
 ```
-- If processing is inactive then all calls to the selected ad type will fail with error `AdError.CODE_MANAGER_IS_DISABLED`.
+- If processing is inactive then all calls to the selected ad type will fail with error `AdError.CodeManagerIsDisabled`.
 - The state will not be saved between sessions.
 - ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
 
 ## Retrieve the Version Number
 To programmatically retrieve the SDK version number at runtime, CAS provides the following method:
-```java
-String sdkVersion = CAS.getSDKVersion();
+```typescript
+const sdkVersion = await CAS.getSDKVersion();
 ```
 
 ## Targeting options
@@ -67,16 +71,22 @@ You can now easily tailor the way you serve your ads to fit a specific audience!
 You’ll need to inform our servers of the users’ details so the SDK will know to serve ads according to the segment the user belongs to.
 
 Set user age. Limitation: 1-99 and 0 is 'unknown'
-```java
-CAS.getTargetingOptions().setAge(12)
+```typescript
+CAS.setTargetingOptions({
+    age: 12,
+});
 ```
 Set user gender.
-```java
-CAS.getTargetingOptions().setGender(TargetingOptions.GENDER_MALE)
+```typescript
+CAS.setTargetingOptions({
+    gender: Gender.Male,
+});
 ```
 Set the user's current location. Location data is not used to CAS; however, it may be used by third party ad networks.
-```java
-CAS.getTargetingOptions().setLocation(userLocation)
+```typescript
+CAS.setTargetingOptions({
+    location: userLocation,
+});
 ```
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > Do not use Location just for advertising. Your app should have a valid use case for it as well.
