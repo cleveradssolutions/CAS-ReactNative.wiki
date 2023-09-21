@@ -39,6 +39,5 @@ All adapters for supported networks are found in the `com.cleveradssolutions` de
 > - Follow additional steps to integrate some ad networks if used:
   >   - [Google AdMob](Additional-Google-AdMob-steps)
   >   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-  >   - [Yandex Mobile Ads](Additional-Yandex-Mobile-Ads-steps)
 > - Don’t forget to implement [app-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 > - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
