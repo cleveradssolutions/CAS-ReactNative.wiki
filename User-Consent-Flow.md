@@ -28,7 +28,7 @@ The user will see the consent flow when your app create CAS Manager. When the us
 ```typescript
 const {manager, result} = await CAS.buildManager({
     casId: '1234567890'
-});
+}, onConsentFlowReleasedCallback);
 ```
 
 > <img alt="Danger" src="https://github.com/cleveradssolutions/.github/blob/main/badge/danger.svg"><br>
