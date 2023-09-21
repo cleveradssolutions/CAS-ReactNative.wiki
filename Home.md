@@ -104,6 +104,29 @@ ENABLE_OPTIMAL=1 pod install
 The solution is fully compatible with apps in the [Google Families Ads Program], read more below.
 - A **Base SDK** of CleverAdsSolutions only without dependencies on third party adapters. Using only the base SDK, you can add any adapters separately. Already included into library.
 
+#### Automatically configure project
+Your project requires additional configurations that can be performed automatically by a special script. Just download the script and run the command.  Repeat the script before every update of the application to make sure you are using up-to-date configurations.
+1. Download the [casconfig.rb](https://github.com/cleveradssolutions/CAS-iOS/releases/download/3.2.5/casconfig.rb) 
+2. Place the script in the directory with the app `.xcodeproj` file
+3. Open the terminal window and run command:
+```
+ruby casconfig.rb CASID
+```
+
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> In most cases, a CASID is the same as your app store ID.  
+> You can find an app store ID in the URL of your app’s Apple App Store URL. For example, the URL is `apps.apple.com/us/app/id123456789` then app store ID is `123456789`.  
+> 
+> If you haven't created an CAS account and registered an app yet, now's a great time to do so at https://cleveradssolutions.com  
+> If you just want to experiment or test the SDK, you can skip the configuration your project.
+
+Check the additional features of the script by running the command:
+```
+ruby casconfig.rb --help
+```
+#### Manually configure project
+Instead of using a script, you can manually complete [additional steps to configure your project](https://github.com/cleveradssolutions/CAS-iOS/wiki/Manually-configure-project).
+
 ### Available networks
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
