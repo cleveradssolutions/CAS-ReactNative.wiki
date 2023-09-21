@@ -3,7 +3,10 @@
 
 - [Automatic consent flow](#automatic-consent-flow)
   - [Privacy policy URL](#privacy-policy-url)
-  - [Overview flow](#overview-flow)
+- [Overview flow](#overview-flow)
+  - [Overview flow (Android)](#overview-flow-android)
+  - [Overview flow (iOS)](#overview-flow-iOS)
+  - [Overview flow (Common)](#overview-flow-common)
   - [Disable flow](#disable-flow)
 - [Manual consent flow](#manual-consent-flow)
 - [Custom Consent Logic](#custom-consent-logic)
@@ -48,8 +51,25 @@ const {manager, result} = await CAS.buildManager({
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > If you don't define a link to your application's policy, the user will follow the link to [Clever Ads Solutions policy](https://cleveradssolutions.com/privacy-policy).
 
-### Overview flow
+### Overview flow (Android)
 <img src="https://user-images.githubusercontent.com/22005013/218118535-3df0c988-93ab-435a-83e0-5f737f627a0b.jpg"  width="300" height="330">
+
+### Overview flow (iOS)
+
+![iOSConsentFlow](https://user-images.githubusercontent.com/22005013/218103785-ae6d0ad8-cc7a-41d6-9132-3dd2bfbdb8b1.jpg)
+
+1. Pre-request user permission form for tracking.
+2. System request from App Tracking Transparency framework.
+3. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
+
+#### Users will not see the ATT request if at least one of the following is true
+- Users using iOS versions below 14.5
+- Users who have indicated that they do not allow apps to ask to track them, by setting *Settings > Privacy, Allow Apps to Request to Track*
+- Users with child accounts, or who are under age 18, who are signed in via their Apple ID
+- Users who have already answered so far
+- The app does not have a usage tracking description in **Info.plist** under `NSUserTrackingUsageDescription` key
+
+### Overview flow (Common)
 
 #### Users will not see the Consent dialog if at least one of following is true
 - Users located in regions that are not covered by information protection
