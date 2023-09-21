@@ -7,11 +7,12 @@
 - [Targeting options](#targeting-options)
 ***
 ## Initialize MediationManager
-In most cases, a `casId` is the same as your application package name.
+In most cases, a `casId` is the same as your application package name / app store app ID.
 - A [package name](https://developer.android.com/studio/build/application-id) uniquely identifies your app on the device and in the Google Play Store.
-- The package name value is case-sensitiv and is often referred to as an `APPLICATION_ID`.
-- Find your app's package name in your module (app-level) Gradle file, usually `app/build.gradle` (example package name: `com.yourcompany.yourproject`).
--  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
+- The package name value is case-sensitive and is often referred to as an `APPLICATION_ID`.
+- For android, find your app's package name in your module (app-level) Gradle file, usually `android/app/build.gradle` (example package name: `com.yourcompany.yourproject`).
+- For iOS, you could get your ID in App Store Connect portal.
+- If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
 - In a real app, it is important that you use your actual CAS manager ID.  
 
 > <img alt="Danger" src="https://github.com/cleveradssolutions/.github/blob/main/badge/danger.svg"><br>
