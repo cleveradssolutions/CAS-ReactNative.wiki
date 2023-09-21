@@ -87,28 +87,3 @@ Double totalRevenue = impression.getLifetimeRevenue();
 The CleverAdsSolution SDK have feature to automatically logs the [ad_impression](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event#public-static-final-string-ad_impression) event whenever your users see an ad impression. Optionally, the alternative event name can be `CAS_Impression`.  
 
 ⭐ Contact support for details of enabling automatic logs the events to Google Analytics from your CAS application.
-
-## Custom collect ad revenue
-The following code shows an implementation example for log `AD_IMPRESSION` event to Google Analytics.
-```java
-if (impression.getPriceAccuracy() == PriceAccuracy.UNDISCLOSED) { 
-    return;
-}
-
-Double revenue = impression.getCpm() / 1000.0;
-
-firebaseAnalytics = FirebaseAnalytics.getInstance(this);
-
-Bundle params = new Bundle();
-params.putString(FirebaseAnalytics.Param.AD_PLATFORM, "CAS");
-params.putString(FirebaseAnalytics.Param.AD_SOURCE, impression.getNetwork());
-params.putString(FirebaseAnalytics.Param.AD_FORMAT, 
-                 impression.getAdType().name());
-params.putString(FirebaseAnalytics.Param.AD_UNIT_NAME, 
-                 impression.getIdentifier());
-params.putDouble(FirebaseAnalytics.Param.VALUE, revenue);
-// All CAS revenue is sent in USD
-params.putString(FirebaseAnalytics.Param.CURRENCY, "USD"); 
-
-firebaseAnalytics.logEvent(FirebaseAnalytics.Event.AD_IMPRESSION, params);
-```
