@@ -32,6 +32,9 @@ All adapters for supported networks are found in the `com.cleveradssolutions` de
   implementation 'com.cleveradssolutions:pangle:5.3.0.5'       // Pangle
 ```
 
+### iOS
+
+
 ***
 > 🔗 **Done! What’s Next?**  
 >
