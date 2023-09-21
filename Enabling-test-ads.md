@@ -35,8 +35,10 @@ To get test ads on this device, set "12345678901234567890123456789012"
 ```
 3. Copy your alphanumeric test device ID to your clipboard.
 4. Modify your code to set the test device ID through add `TestDeviceIDs` before CAS manager initialize.
-```kotlin
-CAS.settings.testDeviceIDs = setOf("12345678901234567890123456789012")
+```typescript
+CAS.setSettings({
+    testDeviceIDs: ["12345678901234567890123456789012"]
+});
 ```
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Be sure to remove the code that sets these test devices before you release your app.
