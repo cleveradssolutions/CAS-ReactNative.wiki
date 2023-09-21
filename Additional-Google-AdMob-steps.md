@@ -48,7 +48,7 @@ To delay app measurement on iOS, add the `GADDelayAppMeasurementInit` key with a
 <true/>
 ```
 
-## Google Ads Consent for cookies
+## Google Ads Consent for cookies (Android)
 If your app has special requirements, you can set the optional SharedPreferences `gad_has_consent_for_cookies`.  
 The Google Mobile Ads SDK will enable [limited ads (LTD)](https://support.google.com/admob/answer/10105530) when the `gad_has_consent_for_cookies` preference is set to zero.
 ```java
