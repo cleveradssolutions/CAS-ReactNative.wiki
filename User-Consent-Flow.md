@@ -24,19 +24,12 @@ In order for CAS and our ad providers to deliver ads that are more relevant to y
 ## Automatic consent flow
 The automatic ask for consent from the user introduced in CAS 3.0. To get consent for collecting personal data of your users, we suggest you use a built-in Consent Flow, comes with a pre-made consent form that you can easily present to your users. That means you no longer need to create your own consent window.  
 
-The user will see the consent flow when your app create CAS Manager. When the user completes the flow, the SDK calls your initialization-completion handler.
-```kotlin
-val builder = CAS.buildManager()
-builder.withCompletionListener{ initConfig ->
-    // The user completes the flow here
-    
-    // Consent status can be checked via
-    // val consent = CAS.settings.userConsent
-
-    // Initialize other 3rd-party SDKs
-} 
+The user will see the consent flow when your app create CAS Manager. When the user completes the flow, the SDK will return you instance of MediationManager and result of initialisation process.
+```typescript
+const {manager, result} = await CAS.buildManager({
+    casId: '1234567890'
+});
 ```
-Don't forget to apply the configuration by calling the `builder.initialize()` function.
 
 > <img alt="Danger" src="https://github.com/cleveradssolutions/.github/blob/main/badge/danger.svg"><br>
 >  You must wait until the user finishes the consent flow before you initialize third-party SDKs (such as MMPs or analytics SDKs). For this reason, initialize such SDKs from within your initialization-completion callback. If you were to initialize these third-party SDKs before the user completes the consent flow, these third-party SDKs would not be able to access relevant identifiers and you would suffer a material impact on measurement, reporting, and ad revenue.
