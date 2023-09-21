@@ -37,4 +37,3 @@ CAS uses a mediation configuration caching system to handle unexpected situation
 > - Follow additional steps to integrate some ad networks if used:
   >   - [Google AdMob](Additional-Google-AdMob-steps)
   >   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-  >   - [Yandex Mobile Ads](Additional-Yandex-Mobile-Ads-steps)
