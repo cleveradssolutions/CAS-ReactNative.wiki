@@ -90,26 +90,34 @@ The following instructions apply if you are using your own or a third-party part
 ### Consent in GDPR and Other regions
 CAS shares these set consent values via adapters to supported mediation partners.  
 
-If the user consents to interest-based advertising, set the user consent `ACCEPTED` flag:
-```kotlin
-CAS.settings.userConsent = ConsentStatus.ACCEPTED
+If the user consents to interest-based advertising, set the user consent `Accepted` flag:
+```typescript
+CAS.setSettings({
+    userConsent: ConsentStatus.Accepted
+});
 ```
-If the user does NOT consent to interest-based advertising, set the user consent `DENIED` flag:
-```kotlin
-CAS.settings.userConsent = ConsentStatus.DENIED
+If the user does NOT consent to interest-based advertising, set the user consent `Denied` flag:
+```typescript
+CAS.setSettings({
+    userConsent: ConsentStatus.Denied
+});
 ```
 Once you set the consent value, CAS will continue to respect that value for the lifetime of your application or until the user consents to interest-based advertising.
 
 ### Multi-State Consumer privacy laws
 California and Virginia laws may require you to display a “Do Not Sell or Share My Personal Information” link or provide other options to users located in those states to opt out of interest-based advertising. You must set a flag that indicates whether users in those states opt out of interest-based advertising or the sale or share of personal information for interest-based advertising.
 
-If a user does NOT opt out of interest-based advertising, set the `OPT_IN_SALE` flag: 
-```kotlin
-CAS.settings.ccpaStatus = CCPAStatus.OPT_IN_SALE
+If a user does NOT opt out of interest-based advertising, set the `OptInSale` flag: 
+```typescript
+CAS.setSettings({
+    ccpaStatus: CCPAStatus.OptInSale
+});
 ```
-If a user does opt out of interest-based advertising, set the `OPT_OUT_SALE` flag:
-```kotlin
-CAS.settings.ccpaStatus = CCPAStatus.OPT_OUT_SALE
+If a user does opt out of interest-based advertising, set the `OptOutSale` flag:
+```typescript
+CAS.setSettings({
+    ccpaStatus: CCPAStatus.OptOutSale
+});
 ```
 You do not need to set this flag for users who are outside California. If you do set this flag for such users, this will not impact how ads are served to them.
 
