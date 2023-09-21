@@ -1,10 +1,9 @@
 ## Validate integration
 The CAS SDK provides an easy way to verify that you’ve successfully integrated any additional adapters; it also makes sure all required dependencies and frameworks were added for the various mediated ad networks.   
 After you have finished your integration, call the following static method and confirm that all networks you have implemented are marked as VERIFIED:  
-```java
-CAS.validateIntegration(activity);
+```typescript
+CAS.debugValidateIntegration();
 ```
-Find log information by tag: **CASIntegrationHelper**
 
 Once you’ve successfully verified your integration, please remember to **remove the integration helper from your code**.
 
@@ -13,8 +12,10 @@ The Integration Helper tool reviews everything, including ad networks you may ha
 ## Debug log mode
 The enabled Debug Mode will display a lot of useful information for debugging about the states of the SDK with log tag `CAS`.    
 Disabled by default. Disabling Debug Mode may improve application performance. 
-```java
-CAS.getSettings().setDebugMode(true);
+```typescript
+CAS.setSettings({
+    debugMode: true,
+});
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
