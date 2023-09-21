@@ -8,6 +8,9 @@ You can find your Admob App ID in the CAS UI:
 
 1. Click the **Show AdMob App ID** button.
 2. Copy the id from the form.
+
+### Android
+
 3. Add a `<meta-data>` tag with `android:name="com.google.android.gms.ads.APPLICATION_ID"` in your app's `AndroidManifest.xml` file.
 4. Insert AdMob app ID to `android:value`, surrounded by quotation marks, as shown below.
 ```xml
