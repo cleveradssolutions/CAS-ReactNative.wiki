@@ -13,7 +13,7 @@ CAS.setAudienceNetworkDataProcessingOptions({
     state: 1,
     options: ['LDU'],
     country: 1000,
-})
+});
 ```
 
 ## Network security configuration (Android)
