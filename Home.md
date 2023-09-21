@@ -129,10 +129,7 @@ Instead of using a script, you can manually complete [additional steps to config
 
 ### Available networks
 
-In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
-
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
-> To receive release updates [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Android?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Android/subscription)   
+In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.     
 
 | Network | Banner | Interstitial | Rewarded | Optimal | Families  | Notes |
 |:-------:|:------:|:------------:|:--------:|:-------:|:---------:|:-----:|
