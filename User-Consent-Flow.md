@@ -54,14 +54,16 @@ const {manager, result} = await CAS.buildManager({
 - Users located in regions that are not covered by information protection
 - Users who are subject to COPPA restrictions.
 - Users who have seen the Google User Messaging Platform form.
-- Users for whom consent is defined in the `CAS.settings.setUserConsent()`
+- Users for whom consent is defined in the `CAS.setSettings({userConsent: value})`
 
 ### Disable flow
-CAS consent flow is enabled by default. You can disable the consent flow by building CAS Manager `withConsentFlow()`:
-```kotlin
-builder.withConsentFlow(
-    ConsentFlow(isEnabled = false)
-)
+CAS consent flow is enabled by default. You can disable the consent flow by building CAS Manager with `enabled` param:
+```typescript
+const {manager, result} = await CAS.buildManager({
+    consentFlow: {
+        enabled: false
+    },
+});
 ```
 
 ## Manual consent flow
