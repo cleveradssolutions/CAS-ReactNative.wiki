@@ -155,7 +155,7 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Yandex Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | [Notes][yaNotes] |
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
-> Please note that some ad networks require you to do Additional integration steps: [Google AdMob](Additional-Google-AdMob-steps). 
+> Please note that some ad networks require you to do Additional integration steps: [Google AdMob](Additional-Google-AdMob-steps), [Meta AudienceNetwork](Meta-AuidienceNetwork). 
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Those ad networks that are not included in standard solutions can be added separately, read more about [Advanced integration].  
