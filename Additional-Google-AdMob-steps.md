@@ -42,7 +42,7 @@ To delay app measurement on Android, add the following `<meta-data>` tag in yo
    </application>
 </manifest>
 ```
-To delay app measurement on iOS, add the `GADDelayAppMeasurementInit` key with a boolean value of `YES` to your app’s `Info.plist`. You can make this change programmatically:
+To delay app measurement on iOS, add the `GADDelayAppMeasurementInit` key with a boolean value of `YES` to your app’s `Info.plist`:
 ```xml
 <key>GADDelayAppMeasurementInit</key>
 <true/>
