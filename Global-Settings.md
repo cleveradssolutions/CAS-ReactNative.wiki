@@ -26,12 +26,14 @@ However, you can choose to disable auto-request when you set `Manual` loading mo
 | HighestPerformance |  Auto  |          Very low         |      Low     |       Possible loss      |
 |       Manual      | Manual<sup>[*3](#manual-f-3)</sup> |          Very low         |      Low     | Depends on the frequency |
 
-```java
-CAS.getSettings().setLoadingMode(LoadingManagerMode.Optimal);
+```typescript
+CAS.setSettings({
+    loadingMode: LoadingManagerMode.Optimal
+});
 ```
 
 <b id="load-f-1">^1</b>: Auto control load mediation ads starts immediately after initialization and will prepare displays automatically.  
 
 <b id="actual-f-2">^2</b>: Potential increase in revenue by increasing the frequency of ad requests. At the same time, it greatly affects the performance of the application.  
 
-<b id="manual-f-3">^3</b>: Manual control loading mediation ads requires manual preparation of advertising content for display. Use ad loading methods before trying to show: `MediationManager.loadInterstitial(), MediationManager.loadRewardedVideo(), CASBannerView.loadNextAd()`.  
+<b id="manual-f-3">^3</b>: Manual control loading mediation ads requires manual preparation of advertising content for display. Use ad loading methods before trying to show: `MediationManager.loadInterstitial(), MediationManager.loadRewardedVideo(), BannerAdView.loadNextAd()`.  
