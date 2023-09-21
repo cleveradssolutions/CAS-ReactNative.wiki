@@ -9,6 +9,7 @@
 - [Custom Consent Logic](#custom-consent-logic)
   - [Consent in GDPR and Other regions](#consent-in-gdpr-and-other-regions)
   - [Multi-State Consumer privacy laws](#multi-state-consumer-privacy-laws)
+- [Additional iOS Steps](#additional-ios-steps)
 ***
 In order for CAS and our ad providers to deliver ads that are more relevant to your users, as a mobile app publisher, you need to collect explicit user consent for use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
 
@@ -120,6 +121,8 @@ CAS.setSettings({
 });
 ```
 You do not need to set this flag for users who are outside California. If you do set this flag for such users, this will not impact how ads are served to them.
+
+## Additional iOS Steps
 
 ***
 >  🔗 **Done! What’s Next?**  
