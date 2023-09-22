@@ -9,8 +9,6 @@
 - [Load Banner Ad](#load-banner-ad)
 - [Banner refresh rate](#banner-refresh-rate)
 - [Check Ad Availability](#check-ad-availability)
-- [Banner Ad visibility](#banner-ad-visibility)
-- [Free Ad memory](#free-ad-memory)
 - [Hardware acceleration for video ads](#hardware-acceleration-for-video-ads)
 ***
 
