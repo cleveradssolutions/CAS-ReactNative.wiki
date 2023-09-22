@@ -70,26 +70,30 @@ manager.showInterstitial(callbacks);
 
 ## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail. Unlimited by default 0 seconds.  
-That the interval starts only after the Interstitial Ad **closes** `AdCallback.onClosed()`.
-During interval after ad closed, display attempts will fire event `AdCallback.onShowFailed()` with `AdError.CODE_INTERVAL_NOT_YET_PASSED`.  
+That the interval starts only after the Interstitial Ad **closes** `ShowAdCallbacks.onClosed()`.
+During interval after ad closed, display attempts will fire event `ShowAdCallbacks.onShowFailed()` with `AdError.CodeIntervalNotYetPassed`.  
 
-You can specify minimal interval **before** initialization to allow overrides settings by the web interface for a given session.
-```java
-CAS.getSettings().setInterstitialInterval(interval);
+You can specify minimal interval **before** initialisation to allow overrides settings by the web interface for a given session.
+```typescript
+CAS.setSettings({
+    interstitialInterval: interval,
+});
 ```
 
 If you need to wait for a period of time after the start of the app or after showing a Rewarded Ad until next Interstitial Ad impression then call the following method:
-```java
-CAS.getSettings().restartInterstitialInterval();
+```typescript
+CAS.restartInterstitialInterval();
 ``` 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
-> We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
+> We recommend define the interstitial ad impression interval once before mediation manager is initialised to be able to override the value remotely via the web interface.
 
 ## Muted Ad sounds
 Indicates if the application’s audio is muted. Affects initial mute state for all ads.  
 Use this method only if your application has its own volume controls.  
-```java
-CAS.getSettings().setMutedAdSounds(true);
+```typescript
+CAS.setSettings({
+    mutedAdSounds: true,
+});
 ```
 
 ## Some best practices
