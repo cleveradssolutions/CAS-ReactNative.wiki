@@ -52,4 +52,4 @@ npm install react-native-cas
 ```
 
 ## Platform setup
-See next steps in [Android](Android-Setup) and [iOS-Setup] sections.  
+See next steps in [Android](Android-Setup) and [iOS](iOS-Setup) sections.  
