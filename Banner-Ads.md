@@ -100,38 +100,26 @@ An ad unit’s automatic refresh rate determines how often a new ad request is g
 We recommended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.
 
 Change the banner automatic refresh rate using the following method:
-```java
-bannerView.setRefreshInterval(interval);
+```xml
+<BannerAd
+    size={BannerAdSize.Banner}
+    refreshInterval={20}
+/>
 // OR disable auto refresh ads
-bannerView.disableAdRefresh();
+<BannerAd
+    size={BannerAdSize.Banner}
+    refreshInterval={0}
+/>
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > - Ad requests should not be made when the device screen is turned off.  
-> - The `isAutoloadEnabled()` has no effect on refreshing the banner ad.
+> - The `isAutoloadEnabled` has no effect on refreshing the banner ad.
 
 ## Check Ad Availability
 You can ask for the ad availability directly by calling the following function:
-```java
-boolean bannerLoaded = bannerView.isAdReady();
-```
-
-## Banner Ad visibility
-The banner is a normal view so you can feel free to change the visibility with the following method:
-```java
-bannerView.setVisibility(View.GONE);
-// And
-bannerView.setVisibility(View.VISIBLE);
-```
-
-## Free Ad memory
-If you no longer need the `bannerView`, please call Destroy to free memory.
-```java
-@Override
-protected void onDestroy() {
-  super.onDestroy();
-  bannerView.destroy();
-}
+```typescript
+const bannerLoaded = await bannerViewRef.current.isAdReady();
 ```
 
 ## Hardware acceleration for video ads
