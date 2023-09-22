@@ -42,34 +42,16 @@ cont adLoaded = await manager.isInterstitialReady();
 ```
 
 ## Ad Callback
-The `AdCallback` handles events related to displaying your Interstitial ad.
-```java
-AdCallback callback = new AdCallback() {  
-    @Override  
-    public void onShown(@NonNull AdStatusHandler ad) {  
-        // Called when ad is shown.
-    }  
-  
-    @Override  
-    public void onShowFailed(@NonNull String message) {  
-        // Called when ad fails to show. 
-    }  
-  
-    @Override  
-    public void onClicked() {  
-        // Called when a click is recorded for an ad.  
-    }  
-  
-    @Override  
-    public void onComplete() {  
-        // Called when ad is completed
-    }  
-  
-    @Override  
-    public void onClosed() {  
-        // Called when ad is dismissed
-    }  
-};
+The `ShowAdCallbacks` handles events related to displaying your Interstitial ad.
+```typescript
+type ShowAdCallbacks = {
+  onImpression?: (ad: AdImpression) => void;
+  onShown?: () => void;
+  onShowFailed?: (message: string) => void;
+  onClicked?: () => void;
+  onComplete?: () => void;
+  onClosed?: () => void;
+}
 ```
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
