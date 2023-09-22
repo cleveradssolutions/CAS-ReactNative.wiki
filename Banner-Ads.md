@@ -1,7 +1,6 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize CAS](Initialize-CAS). 
 
-- [Add to the layout](#add-to-the-layout)
 - [Create programmatically](#create-programmatically)
 - [Ad Size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
@@ -17,24 +16,21 @@
 
 Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.  
 
-This guide shows you how to integrate banner ads from CAS into an Android app. Banner ads are displayed in CASBannerView objects from module CleverAdsSolutions, so the first step toward integrating banner ads is to include a CASBannerView in your view hierarchy. This is typically done either with the layout or programmatically.
+This guide shows you how to integrate banner ads from CAS into app. Banner ads are displayed in BannerAd element, so the first step toward integrating banner ads is to include a BannerAd in your view hierarchy.
 
 ## Add to the layout 
-The first step toward displaying a banner is to place `CASBannerView` in the layout for the Activity or Fragment in which you'd like to display it. The easiest way to do this is to add one to the corresponding XML layout file. Here's an example that shows an activity's `CASBannerView`:  
+The first step toward displaying a banner is to place `BannerAd` in the element tree which you'd like to display it:  
 ```xml
-# main_activity.xml
-...
-  <com.cleversolutions.ads.android.CASBannerView 
-      xmlns:ads="http://schemas.android.com/apk/res-auto"
-      android:id="@+id/bannerView"
-      android:layout_width="match_parent"
-      android:layout_height="wrap_content"
-      android:gravity="center"
-      ads:bannerSize="Standard320x50"/>
-...
+<BannerAd
+    size={BannerAdSize.Banner}
+    onAdViewLoaded={onAdViewLoaded}
+    onAdViewClicked={onAdViewClicked}
+    onAdViewFailed={onAdViewFailed}
+    onAdViewPresented={onAdViewPresented}
+/>
 ```
 Note the following required attributes:  
-`ads:bannerSize` - Set the ad size you'd like to use.  
+`bannerSize` - Set the ad size you'd like to use.  
 See the banner size section below for details.  
 
 On create activity you should set Mediation manager to banner view:
