@@ -3,9 +3,11 @@
 - [Link the project](Link-the-project)
 - Android integration
   - [Android Setup](Android-setup)
+  - [Android Advanced Integration](Android-Advanced-Integration)
   - [Google Play’s Families Policy](Google-Plays-Families-Policy)
 - iOS integration
   - [iOS Setup](iOS-setup)
+  - [iOS Advanced Integration](iOS-Advanced-Integration)
   - [AppStore data disclosure](AppStore-data-disclosure)
 - Additional mediation steps
   - [Google AdMob](Additional-Google-AdMob-steps)
