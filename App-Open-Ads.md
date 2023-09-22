@@ -25,25 +25,23 @@ Cons:
 - Only Google Ads (Admob) is supported.
 
 ## Load the ad
-To load an App Open ad, call the CASAppOpen object's loadAd() method. This method accepts parameter:
-- `Context context` The context.
-- `boolean landscape` The orientation that the ad will be presented in.
-- `LoadAdCallback callback` An object that handles events for loading an app open ad.
-```java
-appOpenAd.loadAd(this, isLandscape, new LoadAdCallback(){
-   @Override
-   public void onAdFailedToLoad(AdError  error) {
-       // Called when an app open ad has failed to load.
-   }
+Manual load Interstitial ads.  
+```typescript
+manager.loadInterstitial();
+```
 
-   @Override
-   public void onAdLoaded() {
-       // Called when an app open ad has loaded.
-   }
+You can get a callback for the successful loading of the ads:  
+```typescript
+manager.addListener(MediationManagerEvent.AdLoaded, (e) => {
+    // e contains ad type
+});
+
+manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
+    // e contains ad type and error
 });
 ```
 
-⚠️ Attempting to load a new ad from the `onAdFailedToLoad()` method is strongly discouraged. If you must load an ad from `onAdFailedToLoad()`, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
+⚠️ Attempting to load a new ad from the `MediationManagerEvent.AdFailedToLoad` event listener is strongly discouraged. If you must load an ad from this callback, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
 
 ## Handle fullscreen callback events
 A `setContentCallback()` method passing in a `AdCallback` anonymous class to handle events such as when the ad is presented, fails to present, or when it is dismissed. If a user returns to your app after having left it by clicking on an app open ad, it makes sure they're not presented with another app open ad.
