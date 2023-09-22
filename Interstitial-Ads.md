@@ -37,8 +37,8 @@ manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
-```java
-boolean adLoaded = manager.isInterstitialReady();
+```typescript
+cont adLoaded = await manager.isInterstitialReady();
 ```
 
 ## Ad Callback
