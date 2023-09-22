@@ -56,7 +56,7 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
 
 ```xml
 <BannerAd
-    size={BannerAdSize.Banner}
+    size={BannerAdSize.Adaptive}
     maxWidthDpi={300}
 />
 ```
