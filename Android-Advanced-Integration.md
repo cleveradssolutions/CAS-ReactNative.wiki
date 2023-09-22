@@ -29,3 +29,12 @@ All adapters for supported networks are found in the `com.cleveradssolutions` de
   implementation 'com.cleveradssolutions:yandex:25.10.0.0'     // Yandex Ads
   implementation 'com.cleveradssolutions:pangle:5.3.0.5'       // Pangle
 ```
+***
+> 🔗 **Done! What’s Next?**  
+>
+> - Get started implementation with [Privacy Regulations](Privacy-Regulations)
+> - Follow additional steps to integrate some ad networks if used:
+  >   - [Google AdMob](Additional-Google-AdMob-steps)
+  >   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
+> - Don’t forget to implement [app-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
+> - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
