@@ -45,18 +45,30 @@ manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
-```java
-boolean adLoaded = appOpenAd.isAdAvailable();
+```typescript
+const adLoaded = appOpenAd.isAppOpenAdAvailable();
+```
+
+## Ad Callback
+The `ShowAdCallbacks` handles events related to displaying your Interstitial ad.
+```typescript
+type ShowAdCallbacks = {
+  onImpression?: (ad: AdImpression) => void;
+  onShown?: () => void;
+  onShowFailed?: (message: string) => void;
+  onClicked?: () => void;
+  onComplete?: () => void;
+  onClosed?: () => void;
+}
 ```
 
 ## Show the ad
-In order to show the ad, you'll need an `Activity` context.
-```java
-appOpenAd.show(activity);
+```typescript
+manager.showAppOpenAd(callbacks);
 ```
 
 ⚠️ Once you’ve successfully call `show()`, you will have shown your user an App Open Ad.  
-In the case you want to serve another App Open Ad, you must repeat `loadAd()` to request an additional ad.
+In the case you want to serve another App Open Ad, you must repeat `loadAppOpenAd` to request an additional ad.
 
 ## Cold starts and loading screens
 The documentation thus far assumes that you only show app open ads when users foreground your app when it is suspended in memory. "Cold starts" occur when your app is launched but was not previously suspended in memory.  
@@ -75,9 +87,7 @@ App open ads help you monetize your app's loading screen, when the app first lau
 - If you have a loading screen under the app open ad, and your loading screen completes loading before the ad is dismissed, you may want to dismiss your loading screen in the `onClosed()` method.
 
 ## Sample use case
-- [Kotlin sample app](https://github.com/cleveradssolutions/CAS-Android/blob/master/kotlin/app/src/main/java/com/cleversolutions/ads/android/sampleapp/SampleAppOpenAd.kt#L30)
-- [Java sample app](https://github.com/cleveradssolutions/CAS-Android/blob/master/java/app/src/main/java/com/cleversolutions/ads/android/sampleapp/SampleAppOpenAd.java#L44)
-
+- [React Native sample app](https://github.com/cleveradssolutions/CAS-ReactNative/example)
 ***
 >  🔗 **Done! What’s Next?**  
 >  
