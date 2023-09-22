@@ -1,7 +1,6 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize CAS](Initialize-CAS). 
 
-- [Create the App Open Ad](#create-the-app-open-ad)
 - [Load an ad](#load-an-ad)
 - [Handle fullscreen callback events](#handle-fullscreen-callback-events)
 - [Check the ad availability](#check-the-ad-availability)
@@ -24,17 +23,6 @@ Pros compared to Interstitial ads:
 
 Cons:
 - Only Google Ads (Admob) is supported.
-
-## Create the App Open Ad
-You can use one of the following static methods to create App Open Ads:
-- A `managerId` is a unique ID number assigned to each of your ad placements when they're created in CAS. If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). In a real app, it is important that you use your actual CAS manager ID.
-```java
-appOpenAd = CASAppOpen.create(managerId)
-```
-- A `manager` is an initialized [MediationManager](Initialize-CAS) instance.
-```java
-appOpenAd = CASAppOpen.create(manager)
-```  
 
 ## Load the ad
 To load an App Open ad, call the CASAppOpen object's loadAd() method. This method accepts parameter:
