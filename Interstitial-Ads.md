@@ -26,11 +26,11 @@ manager.loadInterstitial();
 
 You can get a callback for the successful loading of the ads:  
 ```typescript
-manager?.addListener(MediationManagerEvent.AdLoaded, (e) => {
+manager.addListener(MediationManagerEvent.AdLoaded, (e) => {
     // e contains ad type
 });
 
-manager?.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
+manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
     // e contains ad type and error
 });
 ```
