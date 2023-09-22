@@ -11,34 +11,9 @@ To minimize the intrusiveness, short time periods are ignored.
 Return ads are disabled by default.
 
 ### Enable the ad
-If you want to enable the Return Ads, simply pass `AdCallback` as the parameter of the method.
-```java
-manager.enableAppReturnAds(new AdCallback() {  
-    @Override  
-    public void onShown(@NonNull AdStatusHandler ad) {  
-        // Called when ad is shown.
-    }  
-  
-    @Override  
-    public void onShowFailed(@NonNull String message) {  
-        // Called when ad fails to show. 
-    }  
-  
-    @Override  
-    public void onClicked() {  
-        // Called when a click is recorded for an ad.  
-    }  
-  
-    @Override  
-    public void onComplete() {  
-        // Called when ad is completed
-    }  
-  
-    @Override  
-    public void onClosed() {  
-        // Called when ad is dismissed
-    }  
-})
+If you want to enable the Return Ads, simply pass `ShowAdCallbacks` as the parameter of the method.
+```typescript
+manager.enableAppReturnAds(callbacks)
 ```
 
 ### Disable the ad
