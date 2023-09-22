@@ -1,1 +1,1 @@
-Before this steps, make sure that you done instructions from [Project setup](#Project-Setup) page
+Before this steps, make sure that you done instructions from [Project setup](Project-Setup) page
