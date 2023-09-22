@@ -2,8 +2,10 @@
 - [Project Setup](Home) 
 - [Link the project](Link-the-project)
 - Android integration
+  - [Android Setup](Android-setup)
   - [Google Play’s Families Policy](Google-Plays-Families-Policy)
 - iOS integration
+  - [Android Setup](iOS-setup)
   - [AppStore data disclosure](AppStore-data-disclosure)
 - Additional mediation steps
   - [Google AdMob](Additional-Google-AdMob-steps)
