@@ -32,18 +32,19 @@ See the banner size section below for details.
 ## Ad Size
 | Size in dp (WxH) |      Description     |    Availability    |  AdSize |
 |:----------------:|:--------------------:|:------------------:|:----------------:|
-|      320x50      |    Standard Banner   | Phones and Tablets |      BANNER      |
-|      728x90      |    IAB Leaderboard   |       Tablets      |    LEADERBOARD   |
-|      300x250     | IAB Medium Rectangle | Phones and Tablets | MEDIUM_RECTANGLE |
-| Adaptive | Adaptive banner | Phones and Tablets | getAdaptiveBanner() |
-| 320x50 or 728x90 | Smart Banner | Phones and Tablets | getSmartBanner() |
+|      320x50      |    Standard Banner   | Phones and Tablets |      Banner      |
+|      728x90      |    IAB Leaderboard   |       Tablets      |    Leaderboard   |
+|      300x250     | IAB Medium Rectangle | Phones and Tablets | MediumRectangle |
+| Adaptive | Adaptive banner | Phones and Tablets | Adaptive |
+| 320x50 or 728x90 | Smart Banner | Phones and Tablets | Smart |
 
-> ❕Typically, Smart Banners on phones have a `BANNER` size. Or on tablets a `LEADERBOARD` size.
+> ❕Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
 
 Change the banner ad size using the following method:
-```java
-AdSize adSize = AdSize.BANNER;
-bannerView.setSize(adSize);
+```xml
+<BannerAd
+    size={BannerAdSize.Banner}
+/>
 ```
 
 ### Adaptive Banners
@@ -53,12 +54,11 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
 - The width of adaptive banners cannot be less than 300 dp.  
 - The adaptive banners use fixed aspect ratios instead of fixed heights.
 
-Use the appropriate static methods on the ad size class, such as `AdSize.getAdaptiveBanner(context, maxWidthDPI)` to get an adaptive `AdSize` object.
-```java
-// Get adaptive size with width parameter:
-adSize = AdSize.getAdaptiveBanner(context, maxWidthDPI);
-// Get adaptive size in full screen width:
-adSize = AdSize.getAdaptiveBannerInScreen(context);
+```xml
+<BannerAd
+    size={BannerAdSize.Banner}
+    maxWidthDpi={300}
+/>
 ```
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > After changing the screen orientation, you should get the new adaptive ad size using the same method. And pass the size to the view. This will destroy the current ad content and load a new one.
