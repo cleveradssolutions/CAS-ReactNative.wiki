@@ -17,65 +17,38 @@ This guide explains how to integrate rewarded video ads into an Android app.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual` only.
 
 Manual load Rewarded ads.   
-```java
+```typescript
 manager.loadRewardedAd();
 ```
 
 You can get a callback for the successful loading of the ads:
-```java
-manager.getOnAdLoadEvent().add(new AdLoadCallback() {  
-    @Override  
-    public void onAdLoaded(@NonNull AdType type) {  
-        if (type == AdType.Rewarded) {  
-            // Rewarded loaded  
-        }  
-    }  
-  
-    @Override  
-    public void onAdFailedToLoad(@NonNull AdType type, @Nullable String error) {  
-        if (type == AdType.Rewarded) {  
-            // Rewaeded failed to load with error  
-        }  
-    }  
+```typescript
+manager.addListener(MediationManagerEvent.AdLoaded, (e) => {
+    // e contains ad type
+});
+
+manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
+    // e contains ad type and error
 });
 ```
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
-```java
-boolean adLoaded = manager..isRewardedAdReady();
+```typescript
+const adLoaded = await manager.isRewardedAdReady();
 ```
 
 ## Ad Callback
-The `AdCallback` handles events related to displaying your Rewarded ad.
-```java
-AdCallback callback = new AdCallback() {  
-    @Override  
-    public void onShown(@NonNull AdStatusHandler ad) {  
-        // Called when ad is shown.
-    }  
-  
-    @Override  
-    public void onShowFailed(@NonNull String message) {  
-        // Called when ad fails to show. 
-    }  
-  
-    @Override  
-    public void onClicked() {  
-        // Called when a click is recorded for an ad.  
-    }  
-  
-    @Override  
-    public void onComplete() {  
-        // Called when ad is completed
-        Log.d("Sample", "The user earned the reward.");
-    }  
-  
-    @Override  
-    public void onClosed() {  
-        // Called when ad is dismissed
-    }  
-};
+The `ShowAdCallbacks` handles events related to displaying your Rewarded ad.
+```typescript
+type ShowAdCallbacks = {
+  onImpression?: (ad: AdImpression) => void;
+  onShown?: () => void;
+  onShowFailed?: (message: string) => void;
+  onClicked?: () => void;
+  onComplete?: () => void;
+  onClosed?: () => void;
+}
 ```
 
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
@@ -88,12 +61,11 @@ AdCallback callback = new AdCallback() {
 ## Show the ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.  
 
-The `showRewardedAd()` method requires `Activity` and `AdCallback` instances as arguments. 
-- `activity` The Activity instance should be the activity from which the rewarded ad is presented.
-- `callback` The callback for Rewarded ad events.  
-When you show a rewarded ad, you will use an `AdCallback` object to handle reward events `onComplete()`.
-```java
-manager.showRewardedAd(activity, callback);
+The `showRewardedAd()` method requires `ShowAdCallbacks` instance as arguments. 
+- `callbacks` The callbacks for Rewarded ad events.  
+When you show a rewarded ad, you will use an `ShowAdCallbacks` object to handle reward events `onComplete()`.
+```typescript
+manager.showRewardedAd(callbacks);
 ```
 
 ## Allow Interstitial ads
