@@ -75,11 +75,14 @@ To further customize the behavior of your ad, you can hook onto a number of even
 >  Read more about event `onAdViewPresented` with [Impression level data](Impression-Level-Data).
 
 ## Autoload Banner Ad
-A `isAutoloadEnabled()` value that determines whether autoloading of ads in the receiver is enabled.  
+A `isAutoloadEnabled` value that determines whether autoloading of ads in the receiver is enabled.  
 If enabled, you do not need to call the `loadNextAd()` method from next section to load ads.  
 Change the banner autoload ad using the following method:
-```java
-bannerView.setAutoloadEnabled(true);
+```xml
+<BannerAd
+    size={BannerAdSize.Banner}
+    isAutoloadEnabled={false}
+/>
 ```
 By default disabled if global state `AdsSettings.loadingMode` is `LoadingManagerMode.Manual`.
 And changes will override global state of `AdsSettings.loadingMode` for specific Banner View.
