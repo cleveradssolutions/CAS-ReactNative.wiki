@@ -27,7 +27,7 @@ Cons:
 ## Load the ad
 Manual load Interstitial ads.  
 ```typescript
-manager.loadInterstitial();
+manager.loadAppOpenAd(isLandscape: boolean);
 ```
 
 You can get a callback for the successful loading of the ads:  
@@ -42,38 +42,6 @@ manager.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
 ```
 
 ⚠️ Attempting to load a new ad from the `MediationManagerEvent.AdFailedToLoad` event listener is strongly discouraged. If you must load an ad from this callback, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
-
-## Handle fullscreen callback events
-A `setContentCallback()` method passing in a `AdCallback` anonymous class to handle events such as when the ad is presented, fails to present, or when it is dismissed. If a user returns to your app after having left it by clicking on an app open ad, it makes sure they're not presented with another app open ad.
-
-```java
-appOpenAd.setContentCallback(new AdCallback() {  
-    @Override  
-    public void onShown(@NonNull AdStatusHandler ad) {  
-        // Called when ad is shown.
-    }  
-  
-    @Override  
-    public void onShowFailed(@NonNull String message) {  
-        // Called when ad fails to show. 
-    }  
-  
-    @Override  
-    public void onClicked() {  
-        // Called when a click is recorded for an ad.  
-    }  
-  
-    @Override  
-    public void onComplete() {  
-        // Called when ad is completed
-    }  
-  
-    @Override  
-    public void onClosed() {  
-        // Called when ad is dismissed
-    }  
-});
-```
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
