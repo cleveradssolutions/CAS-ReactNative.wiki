@@ -5,7 +5,7 @@
   - [Android Setup](Android-setup)
   - [Google Play’s Families Policy](Google-Plays-Families-Policy)
 - iOS integration
-  - [Android Setup](iOS-setup)
+  - [iOS Setup](iOS-setup)
   - [AppStore data disclosure](AppStore-data-disclosure)
 - Additional mediation steps
   - [Google AdMob](Additional-Google-AdMob-steps)
