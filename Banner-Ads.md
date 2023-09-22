@@ -26,7 +26,7 @@ The first step toward displaying a banner is to place `BannerAd` in the element 
 />
 ```
 Note the following required attributes:  
-`bannerSize` - Set the ad size you'd like to use.  
+`size` - Set the ad size you'd like to use.  
 See the banner size section below for details. 
 
 ## Ad Size
