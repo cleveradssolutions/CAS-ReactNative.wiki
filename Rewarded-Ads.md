@@ -70,17 +70,21 @@ manager.showRewardedAd(callbacks);
 
 ## Allow Interstitial ads
 Sometimes a situation occurs when filling Rewarded ads is not enough, in this case, you can allow the display of Interstitial ads to receiving a reward in any case. This option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue.  
-Interstitial Ads does not require to watch the video to the end, but the `AdCallback.onComplete()` event will be invoked in any case.  
+Interstitial Ads does not require to watch the video to the end, but the `onComplete()` event will be invoked in any case.  
 Disabled by default.  
-```java
-CAS.getSettings().setAllowInterstitialAdsWhenVideoCostAreLower(true);
+```typescript
+CAS.setSettings({
+    allowInterstitialAdsWhenVideoCostAreLower: true,  
+});
 ```
 
 ## Muted Ad sounds
 Indicates if the application’s audio is muted. Affects initial mute state for all ads.  
 Use this method only if your application has its own volume controls.  
-```java
-CAS.getSettings().setMutedAdSounds(true);
+```typescript
+CAS.setSettings({
+    mutedAdSounds: true,
+});
 ```
 
 ***
