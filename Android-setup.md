@@ -66,13 +66,3 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Those ad networks that are not included in standard solutions can be added separately, read more about [Advanced integration].
-
-***
-> 🔗 **Done! What’s Next?**  
->
-> - Get started implementation with [Privacy Regulations](Privacy-Regulations)
-> - Follow additional steps to integrate some ad networks if used:
-  >   - [Google AdMob](Additional-Google-AdMob-steps)
-  >   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-> - Don’t forget to implement [app-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
-> - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
