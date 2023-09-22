@@ -1,7 +1,7 @@
 Before this steps, make sure that you done instructions from [Project setup](Home) page
 
 ***
-## Add Maven repositories (Android)
+## Add Maven repositories
 Add the following lines of `repositories` block to the `android/build.gradle` file so that Gradle can download the artifacts of ad networks:
 ```gradle
 allprojects {
@@ -22,8 +22,6 @@ allprojects {
 ## Add Ads Solution
 Clever Ads Solutions provide ready-made solutions for you to choose from.  
 Such solutions do not require you to add each network adapter separately in dependencies. 
-
-### Android 
 Add one of the following `dependencies` of the standard Clever Ads Solution to your `android/app/build.gradle` file.
 - An **Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
 ```gradle
