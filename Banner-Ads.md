@@ -1,7 +1,6 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize CAS](Initialize-CAS). 
 
-- [Create programmatically](#create-programmatically)
 - [Ad Size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
 - [Ad events](#ad-events)
@@ -14,11 +13,7 @@
 - [Hardware acceleration for video ads](#hardware-acceleration-for-video-ads)
 ***
 
-Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.  
-
-This guide shows you how to integrate banner ads from CAS into app. Banner ads are displayed in BannerAd element, so the first step toward integrating banner ads is to include a BannerAd in your view hierarchy.
-
-## Add to the layout 
+## Create programmatically
 The first step toward displaying a banner is to place `BannerAd` in the element tree which you'd like to display it:  
 ```xml
 <BannerAd
@@ -31,29 +26,7 @@ The first step toward displaying a banner is to place `BannerAd` in the element 
 ```
 Note the following required attributes:  
 `bannerSize` - Set the ad size you'd like to use.  
-See the banner size section below for details.  
-
-On create activity you should set Mediation manager to banner view:
-```java
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-  super.onCreate(savedInstanceState);
-  CASBannerView bannerView = findViewById<CASBannerView>(R.id.bannerView);
-  bannerView.setManager(manager);
-}
-```
-
-## Create programmatically
-```java
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-  super.onCreate(savedInstanceState);
-  CASBannerView bannerView = new CASBannerView(this, manager);
-
-  // Add bannerView to your view hierarchy.
-  addContentView(bannerView, new LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
-}
-```
+See the banner size section below for details. 
 
 ## Ad Size
 | Size in dp (WxH) |      Description     |    Availability    |  AdSize |
