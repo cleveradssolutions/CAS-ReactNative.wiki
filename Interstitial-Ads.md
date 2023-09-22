@@ -12,7 +12,7 @@
 
 Interstitial ads are full-screen ads that cover the interface of their host app. They're typically displayed at natural transition points in the flow of an app, such as between activities or during the pause between levels in a game. When an app shows an interstitial ad, the user has the choice to either tap on the ad and continue to its destination or close it and return to the app.  
 
-This guide explains how to integrate interstitial ads into an Android app.  
+This guide explains how to integrate interstitial ads into app.  
 
 ## Load an ad
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
@@ -20,26 +20,18 @@ This guide explains how to integrate interstitial ads into an Android app.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual` only.
 
 Manual load Interstitial ads.  
-```java
+```typescript
 manager.loadInterstitial();
 ```
 
 You can get a callback for the successful loading of the ads:  
-```java
-manager.getOnAdLoadEvent().add(new AdLoadCallback() {  
-    @Override  
-    public void onAdLoaded(@NonNull AdType type) {  
-        if (type == AdType.Interstitial) {  
-            // Interstitial loaded  
-        }  
-    }  
-  
-    @Override  
-    public void onAdFailedToLoad(@NonNull AdType type, @Nullable String error) {  
-        if (type == AdType.Interstitial) {  
-            // Interstitial failed to load with error  
-        }  
-    }  
+```typescript
+manager?.addListener(MediationManagerEvent.AdLoaded, (e) => {
+    // e contains ad type
+});
+
+manager?.addListener(MediationManagerEvent.AdFailedToLoad, (e) => {
+    // e contains ad type and error
 });
 ```
 
