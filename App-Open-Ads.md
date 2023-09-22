@@ -67,7 +67,7 @@ type ShowAdCallbacks = {
 manager.showAppOpenAd(callbacks);
 ```
 
-⚠️ Once you’ve successfully call `show()`, you will have shown your user an App Open Ad.  
+⚠️ Once you’ve successfully call `showAppOpenAd()`, you will have shown your user an App Open Ad.  
 In the case you want to serve another App Open Ad, you must repeat `loadAppOpenAd` to request an additional ad.
 
 ## Cold starts and loading screens
