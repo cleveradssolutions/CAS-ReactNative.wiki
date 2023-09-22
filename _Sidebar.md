@@ -1,8 +1,10 @@
 ## Integration
 - [Project Setup](Home) 
 - [Link the project](Link-the-project)
-- [Google Play’s Families Policy](Google-Plays-Families-Policy)
-- [AppStore data disclosure](AppStore-data-disclosure)
+- Android integration
+  - [Google Play’s Families Policy](Google-Plays-Families-Policy)
+- iOS integration
+  - [AppStore data disclosure](AppStore-data-disclosure)
 - Additional mediation steps
   - [Google AdMob](Additional-Google-AdMob-steps)
   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
