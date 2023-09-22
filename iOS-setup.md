@@ -1,3 +1,39 @@
+[Advanced integration]: Advanced-integration
+
+[CAS Base]: https://cleveradssolutions.com
+[casNotes]: https://github.com/cleveradssolutions/CAS-iOS/releases
+[Google Ads]: https://admob.google.com/home
+[amNotes]: https://developers.google.com/admob/ios/rel-notes
+[Unity Ads]: https://unity.com/solutions/unity-ads
+[unNotes]: https://github.com/Unity-Technologies/unity-ads-ios/releases
+[IronSource]: https://www.ironsrc.com
+[isNotes]: https://developers.ironsrc.com/ironsource-mobile/ios/sdk-change-log/
+[AdColony]: https://www.adcolony.com
+[acNotes]: https://github.com/AdColony/AdColony-iOS-SDK/blob/master/CHANGELOG.md
+[Kidoz]: https://kidoz.net
+[kzNotes]: https://github.com/Kidoz-SDK/KIDOZ_iOS_SDK_New_Example
+[SuperAwesome]: https://www.superawesome.com
+[saNotes]: https://github.com/SuperAwesomeLTD/sa-mobile-sdk-ios
+[Vungle]: https://vungle.com
+[vunNotes]: https://github.com/Vungle/iOS-SDK/blob/master/CHANGELOG.md
+[AppLovin]: https://www.applovin.com
+[alNotes]: https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases
+[InMobi]: https://www.inmobi.com
+[imNotes]: https://github.com/InMobi/sdk-sample-code-ios/blob/master/CHANGELOG.md
+[Meta AN]: https://www.facebook.com/business/marketing/audience-network
+[metaNotes]: https://developers.facebook.com/docs/audience-network/setting-up/platform-setup/ios/changelog
+[MyTarget]: https://target.my.com
+[mtNotes]: https://target.my.com/help/partners/mob/ioshistory/en
+[Mintegral]: https://www.mintegral.com
+[minNotes]: http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-ios&lang=en
+[Pangle]: https://www.pangleglobal.com
+[Yandex Ads]: https://yandex.com/dev/mobile-ads
+[yaNotes]: https://github.com/yandexmobile/yandex-ads-sdk-ios/blob/master/changelog/mobileads/CHANGELOG.md
+[Chartboost]: https://www.chartboost.com
+[cbNotes]: https://answers.chartboost.com/en-us/child_article/ios-ios-swift
+[DigitalTurbine]: https://www.digitalturbine.com
+[dtNotes]: https://developer.fyber.com/hc/en-us/articles/360010922578-Marketplace-iOS-Changelog
+
 Before this steps, make sure that you done instructions from [Project setup](Home) page
 
 ***
