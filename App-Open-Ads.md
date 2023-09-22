@@ -87,7 +87,7 @@ App open ads help you monetize your app's loading screen, when the app first lau
 - If you have a loading screen under the app open ad, and your loading screen completes loading before the ad is dismissed, you may want to dismiss your loading screen in the `onClosed()` method.
 
 ## Sample use case
-- [React Native sample app](https://github.com/cleveradssolutions/CAS-ReactNative/example)
+- [React Native sample app](https://github.com/cleveradssolutions/CAS-ReactNative/tree/master/example)
 ***
 >  🔗 **Done! What’s Next?**  
 >  
