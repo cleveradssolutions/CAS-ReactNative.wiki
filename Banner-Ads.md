@@ -61,32 +61,15 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
 />
 ```
 ## Ad events
-To further customize the behavior of your ad, you can hook onto a number of events in the ad's lifecycle: loading, presenting, clicking, and so on. You can listen for these events through the `AdViewListener` interface.
-To use an `AdViewListener` with Banner View, call the setAdListener() method:
-```java
-bannerView.setAdListener(new AdViewListener() {
-    @Override
-    public void onAdViewLoaded(@NonNull CASBannerView view) {
-      // Invokes this callback when ad loaded and ready to present.
-    }
-
-    @Override
-    public void onAdViewFailed(@NonNull CASBannerView view, @NonNull AdError error) {
-      // Invokes this callback when an error occurred with the ad.
-      // To see the error code, see `AdError.getCode()`.
-      // To see a description of the error, see `AdError.getMessage()`.
-    }
-
-    @Override
-    public void onAdViewPresented(@NonNull CASBannerView view, @NonNull AdStatusHandler info) {
-      // Invokes this callback when the ad did present for a user with info about the impression.
-    }
-
-    @Override
-    public void onAdViewClicked(@NonNull CASBannerView view) {
-      // Invokes this callback when a user clicks the ad.
-    }
-});
+To further customize the behavior of your ad, you can hook onto a number of events in the ad's lifecycle: loading, presenting, clicking, and so on. You can listen for these events through the listener callbacks:
+```xml
+<BannerAd
+    size={BannerAdSize.Banner}
+    onAdViewLoaded={() => ...}
+    onAdViewClicked={() => ...}
+    onAdViewFailed={error => ...}
+    onAdViewPresented={impression => ...}
+/>
 ```
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 >  Read more about event `onAdViewPresented` with [Impression level data](Impression-Level-Data).
