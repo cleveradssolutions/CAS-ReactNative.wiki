@@ -88,12 +88,12 @@ By default disabled if global state `AdsSettings.loadingMode` is `LoadingManager
 And changes will override global state of `AdsSettings.loadingMode` for specific Banner View.
 
 ## Load Banner Ad 
-You can use load regardless of the `isAutoloadEnabled()` value for interrupt ad impression and load next ad.
-```java
-bannerView.loadNextAd();
+You can use load regardless of the `isAutoloadEnabled` value for interrupt ad impression and load next ad.
+```typescript
+bannerViewRef.current.loadNextAd();
 ```
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
-> Calling the `loadNextAd()` method if `isAutoloadEnabled()` is active will cause the current ad to be lost and a new ad to start loading.
+> Calling the `loadNextAd()` method if `isAutoloadEnabled` is active will cause the current ad to be lost and a new ad to start loading.
 
 ## Banner refresh rate
 An ad unit’s automatic refresh rate determines how often a new ad request is generated for that ad unit.  
