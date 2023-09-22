@@ -60,9 +60,6 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
     maxWidthDpi={300}
 />
 ```
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
-> After changing the screen orientation, you should get the new adaptive ad size using the same method. And pass the size to the view. This will destroy the current ad content and load a new one.
-
 ## Ad events
 To further customize the behavior of your ad, you can hook onto a number of events in the ad's lifecycle: loading, presenting, clicking, and so on. You can listen for these events through the `AdViewListener` interface.
 To use an `AdViewListener` with Banner View, call the setAdListener() method:
