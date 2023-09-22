@@ -62,11 +62,10 @@ type ShowAdCallbacks = {
 > Read more about event `onShown` with [Impression level data](Impression-Level-Data).
 
 ## Show the ad
-The `showInterstitial()` method requires `Activity` and `AdCallback` instances as arguments. 
-- `activity` The Activity instance should be the activity from which the interstitial ad is presented.
-- `callback` The callback for Interstitial ad events.
-```java
-manager.showInterstitial(activity, callback);
+The `showInterstitial()` method requires `ShowAdCallbacks` instancee as arguments. 
+- `callbacks` The callbacks for Interstitial ad events.
+```typescript
+manager.showInterstitial(callbacks);
 ```
 
 ## Minimum interval between impressions
