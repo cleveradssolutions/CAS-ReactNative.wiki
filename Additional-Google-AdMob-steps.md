@@ -43,33 +43,9 @@ The Google Mobile Ads SDK was initialized incorrectly.
 The Google Mobile Ads SDK was initialized incorrectly.
 ```
 
-## Delay app measurement
-
-By default, the Google Mobile Ads SDK initializes app measurement and begins sending user-level event data to Google immediately when the app starts. This initialization behavior ensures you can enable AdMob user metrics without making additional code changes.
-
-However, if your app requires user consent before these events can be sent, you can delay app measurement until CAS explicitly initialize the Google Mobile Ads SDK.
-
-To delay app measurement on Android, add the following `<meta-data>` tag in your `AndroidManifest.xml`.
-```xml
-<manifest>
-   <application>
-      <meta-data 
-         android:name="com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT" 
-         android:value="true"/>
-   </application>
-</manifest>
-```
-To delay app measurement on iOS, add the `GADDelayAppMeasurementInit` key with a boolean value of `YES` to your app’s `Info.plist`:
-```xml
-<key>GADDelayAppMeasurementInit</key>
-<true/>
-```
-
 ## Google Ads Consent for cookies (Android)
-If your app has special requirements, you can set the optional SharedPreferences `gad_has_consent_for_cookies`.  
-The Google Mobile Ads SDK will enable [limited ads (LTD)](https://support.google.com/admob/answer/10105530) when the `gad_has_consent_for_cookies` preference is set to zero.
-```java
-SharedPreferences sharedPreferences =
-  PreferenceManager.getDefaultSharedPreferences(context);
-sharedPreferences.edit().putInt("gad_has_consent_for_cookies", 0).apply();
+If your app has special requirements, you can use the optional `setGoogleAdsConsentForCookies`.  
+The Google Mobile Ads SDK will enable [limited ads (LTD)](https://support.google.com/admob/answer/10105530) when the `setGoogleAdsConsentForCookies` preference is set to false.
+```typescript
+CAS.setGoogleAdsConsentForCookies(false)
 ```

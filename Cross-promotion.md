@@ -10,7 +10,7 @@ Add sdk to the dependencies section of your `android/app/build.gradle`:
 ```gradle
 dependencies {
   ...
-  implementation "com.cleveradssolutions:cas-promo:3.2.5"
+  implementation("com.cleveradssolutions:cas-promo:3.6.0")
 }
 ```
 Or pass `ENABLE_CROSSPROMO` variable to `pod install`, for example:

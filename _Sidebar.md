@@ -11,6 +11,7 @@
 - Additional mediation steps
   - [Google AdMob](Additional-Google-AdMob-steps)
   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
+  - [Yandex Ads](Additional-Yandex-Mobile-Ads-steps)
 - [Link the project](Link-the-project)
 - [Cross Promotion](Cross-promotion) 
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
