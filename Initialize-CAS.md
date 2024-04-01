@@ -92,6 +92,24 @@ CAS.setTargetingOptions({
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > Do not use Location just for advertising. Your app should have a valid use case for it as well.
 
+Set a list of keywords, interests, or intents related to your application. Words or phrases describe
+the current activity of the user for targeting purposes.
+
+```typescript
+CAS.setTargetingOptions({
+    keywords: ['hello'],
+});
+
+```
+Set the content URL for a website whose content matches the app's primary content. This website
+content is used for targeting and brand safety purposes. Limitation: max URL length 512.
+
+```typescript
+CAS.setTargetingOptions({
+    contentUrl: 'www.website.com',
+});
+```
+
 ***
 >  🔗 **Done! What’s Next?**  
 >
