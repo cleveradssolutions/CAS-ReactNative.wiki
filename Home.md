@@ -41,8 +41,8 @@
 - Gradle 7.1 or higher
 
 :zap: iOS prerequisites:
-- XCode 14.3 or higher
-- iOS 12 or higher
+- XCode 15.1 or higher
+- iOS 13 or higher
 
 ***
 ## Install NPM dependency
