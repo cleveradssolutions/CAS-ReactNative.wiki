@@ -31,7 +31,6 @@ const { manager, result } = await CAS.buildManager(
         },
         testMode: false,
         userId: 'user_id',
-        managerId: 'manager_id',
         adTypes: [AdType.Interstitial, AdType.Banner],
         casId: '1234567890',
     },
